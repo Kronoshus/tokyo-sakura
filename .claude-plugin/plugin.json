@@ -1,0 +1,8 @@
+{
+  "name": "tokyo-sakura",
+  "version": "0.3.0",
+  "description": "Tokyo Sakura: a neon night skyline, blossoms and plum surfaces for the Claude desktop app.",
+  "author": { "name": "Kronoshus", "url": "https://github.com/Kronoshus" },
+  "repository": "https://github.com/Kronoshus/tokyo-sakura",
+  "license": "MIT"
+}

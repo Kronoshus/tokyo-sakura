@@ -1,0 +1,8 @@
+{
+  "name": "tokyo-sakura",
+  "description": "The Tokyo Sakura theme for Claude Code.",
+  "owner": { "name": "Kronoshus", "url": "https://github.com/Kronoshus" },
+  "plugins": [
+    { "name": "tokyo-sakura", "source": "./", "description": "A neon night skyline, blossoms and plum surfaces for the Claude desktop app." }
+  ]
+}
