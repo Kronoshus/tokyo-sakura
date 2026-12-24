@@ -2,9 +2,9 @@
 
 A dark Claude Code theme for the Claude desktop app: a neon Tokyo skyline, cherry blossoms and plum surfaces.
 
-[![Cherry blossoms over a neon Tokyo skyline at night](docs/preview.svg)](docs/features.mp4)
+[![Cherry blossoms over a neon Tokyo skyline at night](docs/preview.svg)](https://youtu.be/caLHXGGWMLo)
 
-**[Watch the feature video](docs/features.mp4)** (54 seconds, with sound). It recreates the app to show each feature, so small details may differ.
+**[Watch the feature video on YouTube](https://youtu.be/caLHXGGWMLo)** (54 seconds, with sound). It recreates the app to show each feature, so small details may differ.
 
 - A skyline whose sky follows your clock: night, dawn, day and dusk
 - Petals that trail the pointer, sweep across when a turn starts and fall when it ends
